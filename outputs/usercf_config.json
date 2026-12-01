@@ -1,0 +1,43 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "similarity": "cosine",
+      "K": 40,
+      "m": 40,
+      "val_RMSE": 0.950869760981988
+    },
+    {
+      "fold": 2,
+      "similarity": "cosine",
+      "K": 40,
+      "m": 40,
+      "val_RMSE": 0.9418992355473881
+    },
+    {
+      "fold": 3,
+      "similarity": "cosine",
+      "K": 30,
+      "m": 30,
+      "val_RMSE": 0.9475207509527369
+    },
+    {
+      "fold": 4,
+      "similarity": "cosine",
+      "K": 30,
+      "m": 30,
+      "val_RMSE": 0.9591418150731302
+    },
+    {
+      "fold": 5,
+      "similarity": "pearson_sw",
+      "K": 50,
+      "m": 50,
+      "val_RMSE": 0.9499950600236786
+    }
+  ],
+  "significance_weighting_threshold": 50,
+  "relevant_threshold": 4,
+  "seed": 42,
+  "validation": "20% acak dari data latih tiap fold, random_state=42"
+}
