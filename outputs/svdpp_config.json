@@ -1,0 +1,75 @@
+{
+  "algorithm": "SVD++",
+  "implementation": "scikit-surprise SVDpp",
+  "surprise_version": "1.1.5",
+  "cache_ratings": true,
+  "folds": [
+    {
+      "fold": 1,
+      "n_factors": 40,
+      "n_epochs": 15,
+      "val_RMSE": 0.929316512078511,
+      "val_MAE": 0.7323632774226951,
+      "val_P@10": 0.06625835189309577,
+      "val_R@10": 0.06157249666175579
+    },
+    {
+      "fold": 2,
+      "n_factors": 20,
+      "n_epochs": 15,
+      "val_RMSE": 0.9235433007511673,
+      "val_MAE": 0.729735233788891,
+      "val_P@10": 0.06015538290788014,
+      "val_R@10": 0.057734630243497065
+    },
+    {
+      "fold": 3,
+      "n_factors": 20,
+      "n_epochs": 20,
+      "val_RMSE": 0.9260738004939087,
+      "val_MAE": 0.7273061655331119,
+      "val_P@10": 0.056222707423580785,
+      "val_R@10": 0.0513696349549223
+    },
+    {
+      "fold": 4,
+      "n_factors": 60,
+      "n_epochs": 15,
+      "val_RMSE": 0.9375805707549535,
+      "val_MAE": 0.7413555737567615,
+      "val_P@10": 0.05880398671096345,
+      "val_R@10": 0.05736308798325223
+    },
+    {
+      "fold": 5,
+      "n_factors": 40,
+      "n_epochs": 15,
+      "val_RMSE": 0.9327922025165786,
+      "val_MAE": 0.7347934821843416,
+      "val_P@10": 0.05973451327433627,
+      "val_R@10": 0.055747222489721915
+    }
+  ],
+  "n_factors_candidates": [
+    20,
+    40,
+    60
+  ],
+  "n_epochs_candidates": [
+    15,
+    20
+  ],
+  "lr_all": 0.007,
+  "reg_all": 0.02,
+  "relevant_threshold": 4,
+  "top_n": 10,
+  "seed": 42,
+  "validation": "20% acak dari data latih tiap fold, random_state=42",
+  "selection_metric": "RMSE",
+  "prediction_matrix": "943 x 1682; row=user_id-1; col=item_id-1",
+  "cold_start": "global mean plus known bias",
+  "rating_range": [
+    1,
+    5
+  ]
+}
