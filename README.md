@@ -4,7 +4,7 @@
 |---|---|---|---|
 | Memory-based CF | User-based CF | `notebooks/01_user_based_cf.ipynb` | Selesai (Progress 1) |
 | Model-based CF | SVD++ | `notebooks/02_svdpp.ipynb` | Belum |
-| CBF | Structured attribute-based (genre) | `notebooks/03_cbf_genre.ipynb` | Belum |
+| CBF | Structured attribute-based (genre) | `notebooks/03_cbf_genre.ipynb` | Selesai (Progress 3) |
 | Hybrid | Parallelized + Weighted | `notebooks/04_hybrid.ipynb` | Belum |
 
 ## Cara menjalankan
@@ -20,3 +20,9 @@
 | Baseline popularitas | - | - | 0.1568 | 0.1361 |
 | User-based CF (tuning per fold) | 0.9449 | 0.7380 | 0.1213 | 0.0839 |
 
+## Hasil Progress 3: CBF genre (rata-rata 5 fold)
+| Model | RMSE | MAE | Precision@10 | Recall@10 |
+|---|---|---|---|---|
+| Baseline rata-rata user | 1.0437 | 0.8362 | - | - |
+| Baseline popularitas | - | - | 0.1568 | 0.1361 |
+| CBF genre (tuning per fold) | 1.0330 | 0.8228 | 0.0267 | 0.0131 |

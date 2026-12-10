@@ -1,0 +1,54 @@
+{
+  "algorithm": "CBF (structured attribute-based, genre)",
+  "feature": "multi-hot 19 genre dari u.item",
+  "similarity": "cosine antar film",
+  "prediction": "item-based: rata-rata rating tetangga genre, dipusatkan per user",
+  "folds": [
+    {
+      "fold": 1,
+      "K": 60,
+      "m": 50,
+      "val_RMSE": 1.0367894246299998
+    },
+    {
+      "fold": 2,
+      "K": 60,
+      "m": 20,
+      "val_RMSE": 1.024353576823751
+    },
+    {
+      "fold": 3,
+      "K": 60,
+      "m": 40,
+      "val_RMSE": 1.037603511141832
+    },
+    {
+      "fold": 4,
+      "K": 60,
+      "m": 40,
+      "val_RMSE": 1.040422902861964
+    },
+    {
+      "fold": 5,
+      "K": 40,
+      "m": 20,
+      "val_RMSE": 1.0366338322215338
+    }
+  ],
+  "K_candidates": [
+    20,
+    40,
+    60
+  ],
+  "relevant_threshold": 4,
+  "top_n": 10,
+  "seed": 42,
+  "validation": "20% acak dari data latih tiap fold, random_state=42",
+  "selection_metric": "RMSE",
+  "prediction_matrix": "943 x 1682; row=user_id-1; col=item_id-1",
+  "cold_start": "rata-rata user, lalu rata-rata global",
+  "rating_range": [
+    1,
+    5
+  ]
+}
