@@ -1,0 +1,55 @@
+{
+  "algorithm": "Hybrid parallelized + weighted (UserCF, SVD++, CBF genre)",
+  "formula": "pred = w_usercf*UserCF + w_svdpp*SVD++ + w_cbf*CBF, sum(w) = 1, w >= 0",
+  "weight_grid_step": 0.1,
+  "n_weight_combinations": 66,
+  "selection_metric": "RMSE validasi",
+  "validation": "20% acak dari data latih tiap fold, random_state=42",
+  "weight_source": "*_valpred_u{f}.npy (model dilatih di latih - validasi)",
+  "evaluation_source": "*_pred_u{f}.npy (model dilatih di seluruh data latih fold)",
+  "folds": [
+    {
+      "fold": 1,
+      "w_usercf": 0.2,
+      "w_svdpp": 0.7,
+      "w_cbf": 0.1,
+      "val_RMSE": 0.9263806761944713,
+      "val_P@10": 0.0688195991091314
+    },
+    {
+      "fold": 2,
+      "w_usercf": 0.2,
+      "w_svdpp": 0.7,
+      "w_cbf": 0.1,
+      "val_RMSE": 0.9199937709218642,
+      "val_P@10": 0.05971143174250832
+    },
+    {
+      "fold": 3,
+      "w_usercf": 0.2,
+      "w_svdpp": 0.7,
+      "w_cbf": 0.1,
+      "val_RMSE": 0.9205498383135148,
+      "val_P@10": 0.05982532751091703
+    },
+    {
+      "fold": 4,
+      "w_usercf": 0.2,
+      "w_svdpp": 0.7,
+      "w_cbf": 0.1,
+      "val_RMSE": 0.9326145908648896,
+      "val_P@10": 0.0592469545957918
+    },
+    {
+      "fold": 5,
+      "w_usercf": 0.3,
+      "w_svdpp": 0.6,
+      "w_cbf": 0.1,
+      "val_RMSE": 0.9258395907973362,
+      "val_P@10": 0.060176991150442484
+    }
+  ],
+  "relevant_threshold": 4,
+  "top_n": 10,
+  "seed": 42
+}
